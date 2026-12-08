@@ -1,38 +1,37 @@
-# > Heavy Downloads
-## 下载大流量
+# > Heavy Downloads (DOMAIN-SET -> LowRate)
+# Large binaries, model weights, media CDNs
+
 .ccmdls.adobe.com
 .dd-video.wowgirls.com
 .hegre.com
-# DOMAIN-SUFFIX,ultrafilms.com
 .gofile.io
 .stream.ne.jp
 .bunkr.ru
 .coomer.su
 .pawchive.pw
 
-## ASMR Connecting
+# ASMR Connecting
 .worker1.asmrconnecting.xyz
 .worker2.hiruma.xyz
 .sharepoint.com
 
-## Alist
+# Alist / OpenList
 .drive.aozaki.cc
 .openlist-proxy.aozaki.cc
 
-## Plex
+# Plex metadata
 .pubsub.plex.tv
 .metadata-static.plex.tv
 .metadata.provider.plex.tv
 
-## hugging face
+# AI / Dev large downloads
 .hf.co
-## LM Studio
-.search.lmstudio.ai
+.cdn-lfs.huggingface.co
+.lmstudio.ai
+.todesktop.com
+.raycast-releases.com
 
-## Qobuz CDN
+# Qobuz CDN & Others
 .streaming-qobuz-std.akamaized.net
-
 .scdn.st
-
-## MoleAPI
 .moleapi.com
