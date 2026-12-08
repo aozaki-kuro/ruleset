@@ -1,0 +1,26 @@
+# > Softbank Residential Static IP (DOMAIN-SET -> Softbank)
+# JP region-locked / strict anti-fraud ticketing, payment, and sensitive accounts
+
+# JP Radio & Ticketing (strict residential IP check)
+.radiko.jp
+.smartstream.ne.jp
+.l-tike.com
+.dwango-ticket.jp
+
+# JP Payment & Shopping (anti-cancellation)
+.skeb.jp
+.skeb-avatar.imgix.net
+.skeb.imgix.net
+.e-scott.jp
+.pay.jp
+.mora.jp
+.ototoy.jp
+.dlsite.com
+.rakuten.co.jp
+.amazon.co.jp
+.tenso.com
+
+# Sensitive personal accounts (single static IP)
+.fastmail.com
+.1password.com
+.1passwordservices.com

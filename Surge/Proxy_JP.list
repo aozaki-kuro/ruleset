@@ -1,57 +1,26 @@
-# > JPN_Only
+# > Japan Standard Services (DOMAIN-SET -> Japan)
+# General JP sites routed via Japan Std (pximg.net stays in LowRate)
 
-### Pixiv
+# Pixiv & Doujin
 .pixiv.net
-.pximg.net
 .fanbox.cc
 .booth.pm
 .pixivsketch.net
 
-### 音乐商店
-.mora.jp
-.ototoy.jp
-.dlsite.com
-.rakuten.co.jp
-.amazon.co.jp
+# JP Hobby & Music Stores
 .melonbooks.co.jp
 .gamers.co.jp
 .animate-onlineshop.jp
+.tc-animate.techorus-cdn.com
 .tower.jp
 .toranoana.jp
 .hmv.co.jp
 .items-store.jp
-
-### L-tike
-.l-tike.com
-
-### 其他商店
-.dwango-ticket.jp
-.animate-onlineshop.jp
-.tc-animate.techorus-cdn.com
 .parco.jp
 .pie.co.jp
 
-### skeb
-.skeb.jp
-.skeb-avatar.imgix.net
-.skeb.imgix.net
-.e-scott.jp
-.pay.jp
-
-### zan-live
+# Live & Fanclubs
 .zan-live.com
-
-## Radiko
-.radiko.jp
-.smartstream.ne.jp
-
-## Fastmail
-.fastmail.com
-
-### Other
-.okx.com
-
-## Fanclub
 .canan8181.com
 .rnqq.jp
 .kemomimirefle.net

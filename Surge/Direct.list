@@ -1,45 +1,25 @@
-# > Force_Direct
-### 强制直连
-DOMAIN-SUFFIX,uptodate.com
-DOMAIN-SUFFIX,safebrowsing.googleapis.com
-DOMAIN-SUFFIX,synology.cn
+# > Force Direct (DOMAIN-SET)
+# Personal direct-access domains; Resilio Sync / Syncthing process rules live in Surge.conf.
 
-### 订阅
-DOMAIN-SUFFIX,api-flowercloud.com
-DOMAIN-SUFFIX,api-huacloud.net
-DOMAIN-SUFFIX,xmancdn.net
-DOMAIN-SUFFIX,dler.cloud
-DOMAIN-SUFFIX,siamparagon.org
+# Medical & NAS
+.uptodate.com
+.uptodate.cn
+.synology.cn
 
-### 时间服务
-DOMAIN-SUFFIX,time.is
-DOMAIN-SUFFIX,time.apple.com
-DOMAIN-SUFFIX,time.asia.apple.com
-DOMAIN-SUFFIX,ntp.aliyun.com
-DOMAIN-SUFFIX,asia.pool.ntp.org
-DOMAIN-SUFFIX,time.asia.apple.com
+# Subscriptions & Services
+.api-flowercloud.com
+.api-huacloud.net
+.xmancdn.net
+.dler.cloud
+.siamparagon.org
 
-### 应用程序直连
-AND,((OR,((PROCESS-NAME,Resilio Sync),(PROCESS-NAME,syncthing),(PROCESS-NAME,Syncthing))),(NOT,((DOMAIN,raw.githubusercontent.com))))
+# Time & Media
+.time.is
+.v4.plex.tv
+.yuyu.lucaairport.qzz.io
+.nicoasmr.com
 
-### BT
-DOMAIN-KEYWORD,tracker
-DOMAIN-KEYWORD,torrent
-
-### Plex
-DOMAIN-SUFFIX,v4.plex.tv
-
-### Script Hub
-# DOMAIN-SUFFIX,script-hub.aozaki.cc
-# DOMAIN-SUFFIX,script-hub-beta.aozaki.cc
-# DOMAIN-SUFFIX,sub.aozaki.cc
-
-### Uptodate
-DOMAIN-SUFFIX,uptodate.com
-DOMAIN-SUFFIX,uptodate.cn
-
-### Emby Direct
-DOMAIN-SUFFIX,yuyu.lucaairport.qzz.io
-
-### NicoASMR
-DOMAIN-SUFFIX,nicoasmr.com
+# High-frequency CN services (avoid GEOIP/FINAL fallback)
+.pixcakeai.com
+.jianguoyun.com
+.ugcimg.cn

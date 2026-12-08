@@ -1,25 +1,19 @@
-# > US_Only
-### 强制指定节点
+# > US Only Services (DOMAIN-SET -> UnitedStates)
+# Note: okx.com removed (US IP prohibited; routed via Yuu-rules/okx.list -> Softbank)
+
 .yande.re
 
-### 服务器与存储相关分流
+# Cloud Storage
 .backblaze.com
 .backblazeb2.com
 
-### Pornhub
+# Media
 .phncdn.com
 .phprcdn.com
 .pornhub.com
 .pornhubpremium.com
-
-## Qobuz CDN
 .qobuz.com
-
-## Razer and community
-.razer.com
-
-## JAV
 .playno1.com
 
-## OKX
-.okx.com
+# Hardware
+.razer.com
